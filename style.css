@@ -1,0 +1,95 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+height:100vh;
+background:#23424a;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* center wrapper */
+
+.container{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* card */
+
+.form-card{
+background:white;
+padding:40px;
+width:360px;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* title */
+
+.form-card h2{
+margin-bottom:20px;
+color:#333;
+}
+
+/* inputs */
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+input:focus{
+outline:none;
+border-color:#23424a;
+}
+
+/* button */
+
+button{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#345b63;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#1c3b42;
+}
+
+/* link */
+
+.link{
+margin-top:15px;
+font-size:14px;
+}
+
+.link a{
+text-decoration:none;
+color:#345b63;
+font-weight:500;
+}
+
+.link a:hover{
+text-decoration:underline;
+}
